@@ -11,6 +11,7 @@ source_directory := "src"
 test: compile-source-files check-signature-wrapping build-examples build-documentation
 
 # Check that long signature fields fit within their columns
+[private]
 check-signature-wrapping:
     just compile examples/tests/signature-wrapping.typ -
 
